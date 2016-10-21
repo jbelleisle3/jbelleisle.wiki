@@ -1,0 +1,1 @@
+The students have started to build the parts for the in flight self storage lockers. 
