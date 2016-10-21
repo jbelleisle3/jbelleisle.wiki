@@ -1,1 +1,0 @@
-9/27/16 The students have started to build the parts to the in flight self storage lockers. 
