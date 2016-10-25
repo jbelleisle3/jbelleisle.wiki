@@ -1,4 +1,4 @@
-# The NASA Hunch project
+# The NASA Hunch Project
 * These students are certified!
 * Dr. Florence Gold (Flo) is our NASA contact. 
 *   The nasa hunch project is where High school students are United involved with Nasa to Create Hardware. 
