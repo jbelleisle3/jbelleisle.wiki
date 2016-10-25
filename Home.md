@@ -1,6 +1,6 @@
 
 
-# Kennett High school Machine Tool Program #  
+# Kennett High School Machine Tool Program 
 
 Slide Show
 
